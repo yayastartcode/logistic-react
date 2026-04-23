@@ -15,28 +15,25 @@ import Testimonials from './components/Testimonials'
 import Blog from './components/Blog'
 import Footer from './components/Footer'
 
-const BASE = 'https://demo.egenslab.com/html/onetrack/preview'
-
 function App() {
   useEffect(() => {
-    // Load JS dependencies in order
     const scripts = [
-      `${BASE}/assets/js/jquery-3.7.1.min.js`,
-      `${BASE}/assets/js/jquery-ui.js`,
-      `${BASE}/assets/js/moment.min.js`,
-      `${BASE}/assets/js/daterangepicker.min.js`,
-      `${BASE}/assets/js/bootstrap.min.js`,
-      `${BASE}/assets/js/popper.min.js`,
-      `${BASE}/assets/js/swiper-bundle.min.js`,
-      `${BASE}/assets/js/slick.js`,
-      `${BASE}/assets/js/waypoints.min.js`,
-      `${BASE}/assets/js/jquery.counterup.min.js`,
-      `${BASE}/assets/js/wow.min.js`,
-      `${BASE}/assets/js/gsap.min.js`,
-      `${BASE}/assets/js/ScrollTrigger.min.js`,
-      `${BASE}/assets/js/jquery.fancybox.min.js`,
-      `${BASE}/assets/js/select-dropdown.js`,
-      `${BASE}/assets/js/custom.js`,
+      '/assets/js/jquery-3.7.1.min.js',
+      '/assets/js/jquery-ui.js',
+      '/assets/js/moment.min.js',
+      '/assets/js/daterangepicker.min.js',
+      '/assets/js/bootstrap.min.js',
+      '/assets/js/popper.min.js',
+      '/assets/js/swiper-bundle.min.js',
+      '/assets/js/slick.js',
+      '/assets/js/waypoints.min.js',
+      '/assets/js/jquery.counterup.min.js',
+      '/assets/js/wow.min.js',
+      '/assets/js/gsap.min.js',
+      '/assets/js/ScrollTrigger.min.js',
+      '/assets/js/jquery.fancybox.min.js',
+      '/assets/js/select-dropdown.js',
+      '/assets/js/custom.js',
     ]
 
     let index = 0
@@ -55,7 +52,6 @@ function App() {
       document.body.appendChild(script)
     }
 
-    // Small delay to let React render DOM first
     const timer = setTimeout(loadNext, 300)
     return () => clearTimeout(timer)
   }, [])

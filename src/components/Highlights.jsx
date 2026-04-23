@@ -9,17 +9,17 @@ const Highlights = () => {
                         <div class="swiper-wrapper">
                             <div class="swiper-slide">
                                 <div class="highlights-img-area">
-                                    <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/company-highlights-img1.jpg" alt="">
+                                    <img src="assets/img/home1/company-highlights-img1.jpg" alt="">
                                 </div>
                             </div>
                             <div class="swiper-slide">
                                 <div class="highlights-img-area">
-                                    <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/company-highlights-img2.jpg" alt="">
+                                    <img src="assets/img/home1/company-highlights-img2.jpg" alt="">
                                 </div>
                             </div>
                             <div class="swiper-slide">
                                 <div class="highlights-img-area">
-                                    <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/company-highlights-img3.jpg" alt="">
+                                    <img src="assets/img/home1/company-highlights-img3.jpg" alt="">
                                 </div>
                             </div>
                         </div>
@@ -87,7 +87,7 @@ const Highlights = () => {
                     </div>
                     <span>OneTrack Operational Highlights: Assets, Destinations, and Transits.</span>
                     <div class="vector">
-                        <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/vector/company-highlights-vector.svg" alt="">
+                        <img src="assets/img/home1/vector/company-highlights-vector.svg" alt="">
                     </div>
                 </div>
             </div>

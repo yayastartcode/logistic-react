@@ -13,7 +13,7 @@ const Testimonials = () => {
                                     <div class="swiper-slide">
                                         <div class="testimonial-card">
                                             <div class="testimonial-img">
-                                                <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/testimonial-card-img1.png" alt="">
+                                                <img src="assets/img/home1/testimonial-card-img1.png" alt="">
                                             </div>
                                             <div class="testimonial-card-content">
                                                 <div class="icon">
@@ -44,7 +44,7 @@ const Testimonials = () => {
                                     <div class="swiper-slide">
                                         <div class="testimonial-card">
                                             <div class="testimonial-img">
-                                                <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/testimonial-card-img2.png" alt="">
+                                                <img src="assets/img/home1/testimonial-card-img2.png" alt="">
                                             </div>
                                             <div class="testimonial-card-content">
                                                 <div class="icon">

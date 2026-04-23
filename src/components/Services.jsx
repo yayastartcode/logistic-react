@@ -18,7 +18,7 @@ const Services = () => {
                     <div class="swiper-slide">
                         <div class="service-card">
                             <a class="service-img-wrap" href="solution-details.html">
-                                <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/service-card-img1.jpg" alt="">
+                                <img src="assets/img/home1/service-card-img1.jpg" alt="">
                             </a>
                             <div class="service-content">
                                 <div class="title-area">
@@ -47,7 +47,7 @@ const Services = () => {
                     <div class="swiper-slide">
                         <div class="service-card">
                             <a class="service-img-wrap" href="solution-details.html">
-                                <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/service-card-img2.jpg" alt="">
+                                <img src="assets/img/home1/service-card-img2.jpg" alt="">
                             </a>
                             <div class="service-content">
                                 <h5>
@@ -67,7 +67,7 @@ const Services = () => {
                     <div class="swiper-slide">
                         <div class="service-card">
                             <a class="service-img-wrap" href="solution-details.html">
-                                <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/service-card-img3.jpg" alt="">
+                                <img src="assets/img/home1/service-card-img3.jpg" alt="">
                             </a>
                             <div class="service-content">
                                 <h5>
@@ -87,7 +87,7 @@ const Services = () => {
                     <div class="swiper-slide">
                         <div class="service-card">
                             <a class="service-img-wrap" href="solution-details.html">
-                                <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/service-card-img4.jpg" alt="">
+                                <img src="assets/img/home1/service-card-img4.jpg" alt="">
                             </a>
                             <div class="service-content">
                                 <h5>
@@ -108,7 +108,7 @@ const Services = () => {
                     <div class="swiper-slide">
                         <div class="service-card">
                             <a class="service-img-wrap" href="solution-details.html">
-                                <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/service-card-img1.jpg" alt="">
+                                <img src="assets/img/home1/service-card-img1.jpg" alt="">
                             </a>
                             <div class="service-content">
                                 <h5>
@@ -128,7 +128,7 @@ const Services = () => {
                     <div class="swiper-slide">
                         <div class="service-card">
                             <a class="service-img-wrap" href="solution-details.html">
-                                <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/service-card-img2.jpg" alt="">
+                                <img src="assets/img/home1/service-card-img2.jpg" alt="">
                             </a>
                             <div class="service-content">
                                 <h5>

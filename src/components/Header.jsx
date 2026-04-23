@@ -5,12 +5,12 @@ const Header = () => {
         <div class="container-fluid d-flex flex-nowrap align-items-center justify-content-between">
             <div class="logo-and-menu-area">
                 <a href="index.html" class="header-logo">
-                    <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/header-logo.svg" alt="">
+                    <img src="assets/img/header-logo.svg" alt="">
                 </a>
                 <div class="main-menu">
                     <div class="mobile-logo-area d-xl-none d-flex align-items-center justify-content-between">
                         <a href="index.html" class="mobile-logo-wrap">
-                            <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/header-logo.svg" alt="">
+                            <img src="assets/img/home1/header-logo.svg" alt="">
                         </a>
                         <div class="menu-close-btn">
                             <i class="bi bi-x"></i>

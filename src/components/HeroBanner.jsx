@@ -7,7 +7,7 @@ const HeroBanner = () => {
                 <div class="swiper-slide">
                     <div class="banner-wrapper">
                         <div class="banner-img-area">
-                            <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/banner-img1.jpg" alt="">
+                            <img src="assets/img/home1/banner-img1.jpg" alt="">
                         </div>
                         <div class="banner-content-wrap">
                             <div class="container">
@@ -33,7 +33,7 @@ const HeroBanner = () => {
                 <div class="swiper-slide">
                     <div class="banner-wrapper">
                         <div class="banner-img-area">
-                            <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/banner-img2.jpg" alt="Banner-img2">
+                            <img src="assets/img/home1/banner-img2.jpg" alt="Banner-img2">
                         </div>
                         <div class="banner-content-wrap">
                             <div class="container">
@@ -59,7 +59,7 @@ const HeroBanner = () => {
                 <div class="swiper-slide">
                     <div class="banner-wrapper">
                         <div class="banner-video-area">
-                            <video autoplay loop muted playsinline src="https://demo.egenslab.com/html/onetrack/preview/assets/video/home1-banner-video.mp4"></video>
+                            <video autoplay loop muted playsinline src="assets/video/home1-banner-video.mp4"></video>
                         </div>
                         <div class="banner-content-wrap">
                             <div class="container">
@@ -85,7 +85,7 @@ const HeroBanner = () => {
                 <div class="swiper-slide">
                     <div class="banner-wrapper">
                         <div class="banner-img-area">
-                            <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/banner-img3.jpg" alt="">
+                            <img src="assets/img/home1/banner-img3.jpg" alt="">
                         </div>
                         <div class="banner-content-wrap">
                             <div class="container">
@@ -111,7 +111,7 @@ const HeroBanner = () => {
                 <div class="swiper-slide">
                     <div class="banner-wrapper">
                         <div class="banner-img-area">
-                            <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/banner-img4.jpg" alt="">
+                            <img src="assets/img/home1/banner-img4.jpg" alt="">
                         </div>
                         <div class="banner-content-wrap">
                             <div class="container">
@@ -139,7 +139,7 @@ const HeroBanner = () => {
         </div>
         <div class="slider-btn-grp-area">
             <div class="slider-btn banner-slider-prev">
-                <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/pagination-img.png" alt="">
+                <img src="assets/img/home1/pagination-img.png" alt="">
                 <div class="arrow">
                     <svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
                         <g>
@@ -150,7 +150,7 @@ const HeroBanner = () => {
                 </div>
             </div>
             <div class="slider-btn banner-slider-next">
-                <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/pagination-img.png" alt="">
+                <img src="assets/img/home1/pagination-img.png" alt="">
                 <div class="arrow">
                     <svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
                         <g>

@@ -170,11 +170,11 @@ const ContactSection = () => {
                                     </div>
                                     <ul class="tracking-list">
                                         <li class="single-tracking">
-                                            <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/icon/tracking-icon.svg" alt="">
+                                            <img src="assets/img/home1/icon/tracking-icon.svg" alt="">
                                             24/7 Real-time location updates.
                                         </li>
                                         <li class="single-tracking">
-                                            <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/icon/tracking-icon.svg" alt="">
+                                            <img src="assets/img/home1/icon/tracking-icon.svg" alt="">
                                             Interactive Tracking Dashboardg
                                         </li>
                                     </ul>
@@ -199,7 +199,7 @@ const ContactSection = () => {
                                         <p>Note: We’ll contact with you as soon as possible.</p>
                                         <span>Face any truoble? <a href="#">Contact Our Expert.</a></span>
                                     </div>
-                                    <img class="vector" src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/vector/tracking-shipment-vector.png"
+                                    <img class="vector" src="assets/img/home1/vector/tracking-shipment-vector.png"
                                         alt="">
                                 </div>
                             </div>

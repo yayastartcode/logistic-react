@@ -7,8 +7,8 @@ const Features = () => {
                 <div class="col-lg-5">
                     <div class="feature-img-wrapper">
                         <div class="feature-img-area">
-                            <img class="feature-img1" src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/feature-img.png" alt="">
-                            <img class="feature-img2" src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/feature-img-bg.jpg" alt="">
+                            <img class="feature-img1" src="assets/img/home1/feature-img.png" alt="">
+                            <img class="feature-img2" src="assets/img/home1/feature-img-bg.jpg" alt="">
                         </div>
                         <p>40ft (FEU) & 20ft (TEU): ~67.7 <span> cubic meters of capacity, ideal for larger container
                                 cargo.</span> ~33.2 cubic meters of capacity, suitable for smaller loads.</p>

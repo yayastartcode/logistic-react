@@ -8,7 +8,7 @@ const Footer = () => {
                     <div class="col-lg-4">
                         <div class="footer-logo-and-social">
                             <div class="logo-area">
-                                <a href="#"><img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/Footer-logo-h1.svg" alt=""></a>
+                                <a href="#"><img src="assets/img/home1/Footer-logo-h1.svg" alt=""></a>
                             </div>
                             <p>123 Business St., Suite 456, City, State, ZIP Code-3456, New York-USA</p>
                             <ul class="social-list">
@@ -25,7 +25,7 @@ const Footer = () => {
                             <ul class="mail-and-call">
                                 <li>
                                     <div class="icon">
-                                        <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/icon/footer-mail.svg" alt="">
+                                        <img src="assets/img/home1/icon/footer-mail.svg" alt="">
                                     </div>
                                     <div class="content">
                                         <p>Send Us Mail</p>
@@ -34,7 +34,7 @@ const Footer = () => {
                                 </li>
                                 <li>
                                     <div class="icon">
-                                        <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/icon/footer-call-icon.svg" alt="">
+                                        <img src="assets/img/home1/icon/footer-call-icon.svg" alt="">
                                     </div>
                                     <div class="content">
                                         <p>Collaborate!</p>
@@ -56,8 +56,8 @@ const Footer = () => {
                                 <h3>Download App</h3>
                             </div>
                             <div class="store">
-                                <a href="#"><img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/icon/play-store.svg" alt="Play-store"></a>
-                                <a href="#"><img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/icon/apple-store.svg" alt="apple-store"></a>
+                                <a href="#"><img src="assets/img/home1/icon/play-store.svg" alt="Play-store"></a>
+                                <a href="#"><img src="assets/img/home1/icon/apple-store.svg" alt="apple-store"></a>
                             </div>
                         </div>
                     </div>

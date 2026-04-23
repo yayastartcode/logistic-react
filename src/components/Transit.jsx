@@ -6,14 +6,14 @@ const Transit = () => {
             <div class="section-title white d-flex align-items-center justify-content-between  wow animate fadeInDown"
                 data-wow-delay="200ms" data-wow-duration="1500ms">
                 <h2>Total Transit Guideline.</h2>
-                <a href="https://demo.egenslab.com/html/onetrack/preview/assets/company-desk.pdf" class="download-btn" download>
+                <a href="assets/company-desk.pdf" class="download-btn" download>
                     Download Guideline
-                    <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/icon/home1-pdf-img.svg" alt="Map-img">
+                    <img src="assets/img/home1/icon/home1-pdf-img.svg" alt="Map-img">
                 </a>
             </div>
             <div class="map-wrapper">
                 <a href="#" class="map-img">
-                    <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/home1-map-img.png" alt="Home1-map-img">
+                    <img src="assets/img/home1/home1-map-img.png" alt="Home1-map-img">
                 </a>
                 <ul>
                     <li>

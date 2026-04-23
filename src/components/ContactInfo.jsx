@@ -70,7 +70,7 @@ const ContactInfo = () => {
             </div>
         </div>
         <div class="container-vector">
-            <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/vector/container-vector.png" alt="">
+            <img src="assets/img/home1/vector/container-vector.png" alt="">
         </div>
     </div>
     <!-- Contact Info End -->

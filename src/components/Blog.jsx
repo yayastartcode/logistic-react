@@ -18,7 +18,7 @@ const Blog = () => {
                 <div class="col-lg-4 col-md-6 wow animate fadeInDown" data-wow-delay="200ms" data-wow-duration="1500ms">
                     <div class="blog-card">
                         <a href="news-details.html" class="blog-img">
-                            <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/home1-blog-img1.jpg" alt="">
+                            <img src="assets/img/home1/home1-blog-img1.jpg" alt="">
                         </a>
                         <div class="blog-card-content">
                             <ul class="blog-meta">
@@ -63,7 +63,7 @@ const Blog = () => {
                 <div class="col-lg-4 col-md-6 wow animate fadeInDown" data-wow-delay="400ms" data-wow-duration="1500ms">
                     <div class="blog-card">
                         <a href="news-details.html" class="blog-img">
-                            <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/home1-blog-img2.jpg" alt="Blog-img2">
+                            <img src="assets/img/home1/home1-blog-img2.jpg" alt="Blog-img2">
                         </a>
                         <div class="blog-card-content">
                             <ul class="blog-meta">
@@ -108,7 +108,7 @@ const Blog = () => {
                 <div class="col-lg-4 col-md-6 wow animate fadeInDown" data-wow-delay="600ms" data-wow-duration="1500ms">
                     <div class="blog-card">
                         <a href="news-details.html" class="blog-img">
-                            <img src="https://demo.egenslab.com/html/onetrack/preview/assets/img/home1/home1-blog-img3.jpg" alt="Blog-img3">
+                            <img src="assets/img/home1/home1-blog-img3.jpg" alt="Blog-img3">
                         </a>
                         <div class="blog-card-content">
                             <ul class="blog-meta">
